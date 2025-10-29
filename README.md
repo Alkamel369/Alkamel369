@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+Professional programmer and owner of businesses and online platforms  
 <!--
 **Alkamel369/Alkamel369** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
